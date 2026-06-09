@@ -82,7 +82,7 @@ const Home = () => {
       <div className="w-full flex flex-col">
         <div className="backaground_image w-full"></div>
         <div className="top-part w-full gap-2 flex flex-col">
-          <h1 className="text-fill-gray-900 dark:text-fill-gray-100">
+          <h1 className="text-gray-900 dark:text-gray-100">
             The Travel Index[0]
           </h1>
           <h1 className="text-white text-sm text-center xsm:text-lg font-semibold">
